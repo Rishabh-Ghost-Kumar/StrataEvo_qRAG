@@ -1,0 +1,70 @@
+// FILE COORDINATE: Licenses/Proprietary_Evaluation_License.txt
+// Strict All-Rights-Reserved Proprietary Evaluation License governing StrataEvo qRAG 100K (+1% Grace) Evaluation Binaries.
+// TARGET HARDWARE: Universal
+
+====================================================================================================
+STRATAEVO qRAG - PROPRIETARY EVALUATION, TESTING & EDUCATIONAL LICENSE AGREEMENT
+GOVERNING JURISDICTION: Abu Dhabi Global Market (ADGM Courts), Al Maryah Island, Abu Dhabi, UAE
+AUTHOR & LICENSOR:      Rishabh Kumar ("Lead Systems Architect" / "Licensor")
+OFFICIAL COORDINATES:   StrataEvo.qRAG@gmail.com
+                        https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG
+                        https://linkedin.com/in/rishabh-kumar-ae
+Copyright (c) 2024-2026 Rishabh Kumar (Abu Dhabi, United Arab Emirates). All Rights Reserved.
+====================================================================================================
+
+1. OWNERSHIP & PROPRIETARY SOVEREIGNTY
+StrataEvo qRAG (built on the NIGHTJAR Architecture, including all C++17 micro-kernel implementations,
+orthogonal vector transformations, adaptive discrete quantization encodings, hierarchical routing
+structures, single-stage contiguous storage layouts, structural fault-tolerant redundancy
+mechanisms, out-of-core sorting engines, zero-malloc search arenas, persistent thread
+pools, Sovereign Dimension Forge compilers, headers, connectors, and pre-compiled .dll / .so binaries) is
+the exclusive proprietary intellectual property and trade secret of Rishabh Kumar.
+THIS SOFTWARE IS PROPRIETARY AND IS NOT OPEN-SOURCE. No rights to underlying C++17 source code
+(StrataEvo_qRAG.cpp) are granted under this Agreement.
+
+2. LIMITED EVALUATION & EDUCATIONAL GRANT (100,000 VECTORS + 1% FREE GRACE PROVISION)
+Subject to strict compliance with this Agreement and prior execution of a Mutual Non-Disclosure
+Agreement (NDA), Rishabh Kumar grants the recipient a revocable, non-exclusive, non-transferable,
+royalty-free license to execute the pre-compiled, symbol-stripped Evaluation Binary (Windows .dll or
+Linux x86-64 / ARM64 .so - soft-capped at 100,000 vectors with a +1% free grace runway up to a hard
+physical ceiling of 101,000 active vectors, returning status +101 inside the grace zone and -110
+thereafter) cryptographically time-locked to an exact Seven (7) Calendar Day evaluation window,
+strictly for:
+  (a) Non-commercial technical benchmarking and 16-Law SEqR-RB-0000 verification;
+  (b) Personal academic study and non-commercial educational research; and
+  (c) Internal pre-procurement pilot testing prior to executing a Commercial Enterprise License.
+Non-Destructive Expiration Guarantee: Upon expiration of the 7-day evaluation window, the licensed
+binary cleanly halts execution without deleting, altering, or damaging any host system files, user
+workspaces, or stored data vaults.
+
+3. STRICT PROHIBITIONS & ANTI-TAMPER COVENANT
+Without a valid, Ed25519-signed Commercial Enterprise License (StrataEvo_qRAG.lic) verified cryptographically
+and executed directly with Rishabh Kumar, you shall NOT:
+  (a) Deploy StrataEvo qRAG in any commercial product, enterprise production system, defense
+      platform, autonomous vehicle/UAV, satellite payload, or revenue-generating service;
+  (b) Reverse-engineer, decompile, disassemble, attach kernel debuggers to, perform side-channel
+      extraction on, or attempt to reconstruct the underlying C++17 source code or mathematical
+      calibration constants of the compiled binaries;
+  (c) Patch, tamper with, or circumvent the 100,000-vector (+1% grace = 101,000) hardware
+      evaluation lock (-110) or cryptographic license watchdog; or
+  (d) Redistribute, sublicense, host as a managed cloud/network service, or bundle the binary
+      with third-party distributions.
+
+4. COMMERCIAL ENTERPRISE & AEROSPACE LICENSING (UNLIMITED 1B+ SCALE & BESPOKE 2D..8192D FORGE)
+Organizations requiring unlimited cardinality (1,000,000,000+ vectors), 30-day enterprise pilots,
+custom vector ceilings, bespoke Dimension Forge binaries (64D, 96D, 128D, 256D, 384D, 512D, 768D,
+1024D, 1536D..8192D), Linux/ARM64/RISC-V flight builds, or commercial deployment rights must execute
+a Commercial Enterprise License under ADGM law:
+
+  Lead Architect & Licensor : Rishabh Kumar
+  Official Inquiries        : StrataEvo.qRAG@gmail.com
+  GitHub                    : https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG
+  LinkedIn                  : https://linkedin.com/in/rishabh-kumar-ae
+  Governing Contract        : See Licenses/Commercial_Enterprise.txt
+  Legal Seat                : ADGM Courts, Al Maryah Island, Abu Dhabi, UAE
+
+5. DISCLAIMER OF WARRANTY & GOVERNING LAW
+THE EVALUATION SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. THIS AGREEMENT SHALL BE
+GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE ABU DHABI GLOBAL MARKET (ADGM), AND
+ALL DISPUTES SHALL BE SUBJECT TO THE EXCLUSIVE JURISDICTION OF THE ADGM COURTS, ABU DHABI, UAE.
+====================================================================================================

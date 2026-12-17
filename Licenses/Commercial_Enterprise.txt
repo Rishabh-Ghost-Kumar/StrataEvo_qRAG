@@ -1,0 +1,187 @@
+// FILE COORDINATE: Licenses/Commercial_Enterprise.txt
+// Sovereign Commercial Enterprise License Agreement (EULA), International Data Sovereignty Governance & Strategic Acquisition Framework under ADGM Law.
+// TARGET HARDWARE: Universal
+
+==================================================================================
+STRATAEVO qRAG: SOVEREIGN COMMERCIAL ENTERPRISE LICENSE & GOVERNANCE AGREEMENT
+==================================================================================
+
+GOVERNING JURISDICTION: Abu Dhabi Global Market (ADGM Courts), Al Maryah Island,
+                        Abu Dhabi, United Arab Emirates (UAE).
+AUTHOR & LICENSOR:      Rishabh Kumar ("Lead Systems Architect" / "Licensor").
+OFFICIAL COORDINATES:   StrataEvo.qRAG@gmail.com
+                        https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG
+                        https://linkedin.com/in/rishabh-kumar-ae
+EFFECTIVE DATE:         December 2026
+
+----------------------------------------------------------------------------------
+PREAMBLE & DUAL-TRACK PROPRIETARY LICENSING ARCHITECTURE
+----------------------------------------------------------------------------------
+This Sovereign Commercial Enterprise License and Governance Agreement (the
+"Agreement") governs the proprietary deployment, intellectual property protection,
+international data sovereignty compliance, and institutional acquisition of the
+StrataEvo qRAG vector retrieval micro-kernel (built on the NIGHTJAR Architecture),
+including its underlying C++17 C-ABI source code, orthogonal vector projection
+engines, adaptive discrete quantization encodings, hierarchical routing structures,
+single-stage contiguous storage subsystems, zero-malloc execution kernels,
+power-loss-durable persistence vaults, and the Sovereign Dimension Forge
+(2D..8192D) compiler (collectively, the "Sovereign Software").
+
+StrataEvo qRAG is 100% proprietary intellectual property of Rishabh Kumar and
+operates under an enforceable Two-Track Proprietary Licensing Framework:
+(a) Proprietary Evaluation Licensing under the Proprietary Evaluation, Testing &
+    Educational License Agreement (see Licenses/Proprietary_Evaluation_License.txt),
+    strictly bounded to 100,000 vectors (+1.0% free grace runway = 101,000 hard
+    physical ceiling) for non-commercial benchmarking and academic study; and
+(b) Sovereign Commercial Licensing governed by the covenants set forth herein for
+    all commercial, enterprise, defense, aerospace, custom-dimension (2D..8192D),
+    custom-limit, or multi-billion vector production deployments.
+
+----------------------------------------------------------------------------------
+ARTICLE 1: THREE-TIER DEPLOYMENT & CAPACITY GOVERNANCE
+----------------------------------------------------------------------------------
+1.1 Proprietary Evaluation & Pilot Framework (Mutual NDA Prerequisite):
+    To safeguard proprietary trade secrets against binary decompilation, executable
+    binaries (.dll / .so), C-ABI headers, and SDK test harnesses are not distributed
+    on public repositories. Access is governed under a three-stage verification path:
+    (a) Stage 1: Live Hardware Demonstration (in person in Abu Dhabi or via technical
+        screen-share) executing SEqR-RB-0000 and direct-I/O hardware audits;
+    (b) Stage 2: Initial 7-Day Evaluation (.dll / .so) soft-capped at One Hundred
+        Thousand (100,000) active vectors with an automated one percent (+1.0%) free
+        grace runway (emitting non-fatal warning +101 inside [100,001..101,000] and
+        enforcing a hard cutoff -110 at 101,000 vectors), cryptographically locked
+        to an exact Seven (7) Calendar Day expiration window;
+    (c) Stage 3: Serious Enterprise Pilot (1,000,000,000+ Vectors Unrestricted) for
+        qualified defense, aerospace, and sovereign entities advancing past initial
+        benchmarking into production due diligence, cryptographically locked to an
+        exact Thirty (30) Calendar Day evaluation sunset; and
+    (d) Non-Destructive Expiration Guarantee: Both 7-day and 30-day evaluation
+        binaries enforce strict non-destructive expiration - cleanly halting licensed
+        execution upon expiration without deleting, altering, or damaging any
+        internal host files, operating environments, or stored customer data vaults.
+
+1.2 Custom Limit Commercial Tier (Bespoke Vector Ceilings + 1.0% Free Grace):
+    Enterprise deployments requiring a contractually defined vector ceiling
+    (e.g., 250,000, 1,000,000, or 25,000,000 vectors) receive a bespoke binary
+    and Ed25519-signed license token (StrataEvo_qRAG.lic) configured with an
+    automated one percent (+1.0%) free grace runway and fixed-day or perpetual
+    ("INFINITY") expiration terms.
+
+1.3 Sovereign Strategic Tier (1,000,000,000+ Vectors Unrestricted):
+    Unrestricted billion-scale vector capacity (1,000,000,000+ vectors with a
+    +1.0% grace ceiling of 1,010,000,000), bespoke Dimension Forge binaries
+    (2D..8192D), Linux/ARM64/RISC-V flight builds, 16/16 SEqR-RB-0000
+    radiation-tolerant aerospace execution profiles, and commercial production
+    deployment rights are reserved exclusively for institutions executing a
+    bilateral Sovereign Strategic Acquisition or Commercial Enterprise Agreement
+    with the Author under ADGM law.
+
+----------------------------------------------------------------------------------
+ARTICLE 2: INTELLECTUAL PROPERTY & ANTI-TAMPER WATCHDOG COVENANT
+----------------------------------------------------------------------------------
+2.1 Trade Secret Protection:
+    The internal mathematical calibration constants, orthogonal transformation
+    parameters, adaptive discrete quantization encodings, structural fault-tolerant
+    redundancy mechanisms, hierarchical routing architectures, zero-malloc
+    execution arena designs, and Sovereign Dimension Forge generators of
+    StrataEvo qRAG (NIGHTJAR Architecture) constitute proprietary trade secrets of
+    Rishabh Kumar, protected under ADGM Intellectual Property Regulations and
+    international copyright treaties (including the Berne Convention and TRIPS
+    Agreement).
+
+2.2 Prohibition on Reverse Engineering:
+    Except as expressly permitted by non-waivable statutory law, no party may
+    decompile, disassemble, hook, attach kernel debuggers to, perform side-channel
+    timing extraction on, or attempt to derive the underlying C++17 source code
+    or mathematical constants of the compiled Sovereign Software binaries.
+
+2.3 Cryptographic License Attestation:
+    All commercial distributions enforce offline RFC 8032 Ed25519 asymmetric
+    cryptographic license verification against a designated offline public
+    key. Unauthorized binary modification, token mutation, or license tampering
+    automatically triggers immediate security termination, blocking
+    unauthorized execution.
+
+----------------------------------------------------------------------------------
+ARTICLE 3: INTERNATIONAL DATA SOVEREIGNTY & AIR-GAP ATTESTATION
+----------------------------------------------------------------------------------
+3.1 Zero-Network Sovereignty Compliance:
+    In alignment with the UAE National Strategy for Artificial Intelligence 2031
+    and international state data sovereignty doctrines, StrataEvo qRAG is
+    engineered to operate 100% offline and air-gapped (SEqR-RB-0000 Law 09). The
+    micro-kernel contains zero network socket descriptors, zero external cloud
+    dependencies, and zero remote telemetry pathways, ensuring that classified
+    national, aerospace, genomic, and defense datasets remain strictly within the
+    physical sovereign borders of the deploying jurisdiction.
+
+3.2 Hardware Root of Trust & Data-at-Rest Security:
+    Persistent storage repositories are engineered with direct zero-network,
+    zero-dependency filesystem semantics fully compatible with host-level and
+    hardware-accelerated AES-256 volume encryption bound directly to the host
+    workstation's Trusted Platform Module (TPM 2.0, ISO/IEC 11889), Hardware
+    Security Module (HSM), or Self-Encrypting Drive (SED) storage controllers.
+
+----------------------------------------------------------------------------------
+ARTICLE 4: RETAINED ACADEMIC RESEARCH & GLOBAL CROSS-BORDER MOBILITY
+----------------------------------------------------------------------------------
+4.1 Retained Personal Cognitive Research Rights:
+    Notwithstanding any commercial license or institutional acquisition of the
+    enterprise StrataEvo qRAG repository, the Author (Rishabh Kumar) irrevocably
+    retains a perpetual, worldwide, royalty-free, non-exclusive license to
+    utilize the foundational mathematical principles, discrete geometric
+    projections, and low-level memory reflex architectures strictly for private,
+    non-commercial, offline cognitive modeling and academic prototyping. All
+    independent cognitive weights and personal research artifacts developed under
+    this reservation remain the exclusive personal property of the Author.
+
+4.2 Global Cross-Border Research Mobility:
+    The Author retains unrestricted global cross-border research and academic
+    mobility rights across international jurisdictions, governed in accordance
+    with multilateral intellectual property conventions and international law.
+
+----------------------------------------------------------------------------------
+ARTICLE 5: INSTITUTIONAL ACQUISITION & EXTERNAL SUBLICENSING COVENANT
+----------------------------------------------------------------------------------
+5.1 Technical Verification Window (30-Day Due Diligence Sunset):
+    Prospective institutional acquirers entering bilateral technical due diligence
+    under an ADGM Non-Disclosure Agreement (NDA) are granted a strict Thirty (30)
+    Calendar Day verification window to audit billion-scale telemetry on internal
+    infrastructure.
+
+5.2 External Sublicensing & Hyperscaler Revenue Allocation:
+    Following a Sovereign Strategic Acquisition, the Acquirer and its wholly-owned
+    subsidiaries receive full internal deployment rights. In the event the
+    Acquirer elects to sublicense, OEM-bundle, or commercially distribute
+    StrataEvo qRAG to any external third-party enterprise, foreign cloud
+    hyperscaler, or minority corporate shareholder:
+    (a) Ninety Percent (90.0%) of all gross licensing, royalty, and commercial
+        proceeds shall be retained by the Acquirer; and
+    (b) Ten Percent (10.0%) of all gross licensing, royalty, and commercial
+        proceeds shall be disbursed perpetually on a quarterly basis as an
+        unencumbered Creator Royalty to the Author's designated sovereign trust.
+
+----------------------------------------------------------------------------------
+ARTICLE 6: GOVERNING LAW & EXCLUSIVE JURISDICTION
+----------------------------------------------------------------------------------
+6.1 Governing Law:
+    This Agreement and any dispute or claim arising out of or in connection with
+    its subject matter or formation shall be governed by and construed in
+    accordance with the commercial laws and regulations of the Abu Dhabi Global
+    Market (ADGM), enacting English Common Law principles in the Emirate of
+    Abu Dhabi, United Arab Emirates.
+
+6.2 Exclusive Jurisdiction:
+    The parties irrevocably submit to the exclusive jurisdiction of the Abu Dhabi
+    Global Market Courts (ADGM Courts, Al Maryah Island, Abu Dhabi, UAE) to
+    settle any dispute or claim arising out of or in connection with this
+    Agreement or the intellectual property of StrataEvo qRAG.
+
+==================================================================================
+RATIFIED AND EXECUTED BY:
+Rishabh Kumar
+Author & Lead Systems Architect, StrataEvo qRAG
+Inquiries: StrataEvo.qRAG@gmail.com
+GitHub:    https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG
+LinkedIn:  https://linkedin.com/in/rishabh-kumar-ae
+Abu Dhabi, United Arab Emirates
+==================================================================================
