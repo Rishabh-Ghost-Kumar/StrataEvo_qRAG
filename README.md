@@ -44,6 +44,25 @@ Mainstream billion-scale vector engines (`HNSW`, `FAISS`, `DiskANN`, `SPANN`) re
 
 ---
 
+## Verified Hardware Proof Vault (v1.0.0)
+
+Unedited, single-take benchmark and qualification recordings executed on a single consumer laptop (**ASUS Vivobook S14 Flip (2022)** — AMD Ryzen 7 5800HS, 8 GB DDR4 3200 MHz, pure CPU execution, zero GPU acceleration):
+
+- **Full Release & Checksums:** [StrataEvo qRAG v1.0.0 — Verified Hardware Proof Vault](https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG/releases/tag/v1.0.0) (~292 MB total, GitHub SHA-256 digests attached per asset)
+
+| # | Clip | Scope | Download |
+| :--- | :--- | :--- | :--- |
+| 1 | BIGANN SIFT-1B (`1B`, 128D) | `73.12%` Recall@10, `5.84 MB` / `11.16 MB` RAM (buffered / uncached `NO_BUFFERING`) | [MP4 (66.7 MB)](https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG/releases/download/v1.0.0/StrataEvo_qRAG_SIFT-1B_Test_Run.mp4) |
+| 2 | INRIA SIFT-1M (`1M`, native 128D) | `4701.36 ms` build, `132.00 MB` core (`3.88x`), `96.64%` Recall@10, `1% BER` tested | [MP4 (23.0 MB)](https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG/releases/download/v1.0.0/StrataEvo_qRAG_SIFT-1M_Test_Run.mp4) |
+| 3 | Yandex Deep-10M (`9.99M`, 96D) | `31.48 s` build (`15.60 MB` peak), `96.20%–97.40%` Recall@10 | [MP4 (56.6 MB)](https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG/releases/download/v1.0.0/StrataEvo_qRAG_Deep-10M_Test_Run.mp4) |
+| 4 | 384D + Compaction + Yahoo! (`677,305`) | `99.00%` Recall, honest `21.57x` amortized write-amp, `88.42%` retention @ `1.0% BER` | [MP4 (53.6 MB)](https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG/releases/download/v1.0.0/StrataEvo_qRAG_384D_Test_Run.mp4) |
+| 5 | `SEqR-RB-0000` (Windows 11) | `16 / 16 [QUALIFIED]`, 3/3 `[5-GAP]` `[PASS]`, `1M Build=6.66s`, `P50=104.4 us` | [MP4 (38.5 MB)](https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG/releases/download/v1.0.0/StrataEvo_qRAG_SEqR-RB-0000_Windows_Test_Run.mp4) |
+| 6 | `SEqR-RB-0000` (Ubuntu `ext4` / WSL2) | `16 / 16 [QUALIFIED]`, `Elapsed=34.72s`, `MaxRSS=209992 KB`, `P50=39.5 us`, `Exit=0` | [MP4 (53.3 MB)](https://github.com/Rishabh-Ghost-Kumar/StrataEvo_qRAG/releases/download/v1.0.0/StrataEvo_qRAG_SEqR-RB-0000_Linux_Test_Run.mp4) |
+
+*Large-scale storage runs used bare-metal Windows 11 (`FILE_FLAG_NO_BUFFERING`) to avoid WSL2 9P/virtual-disk distortion; full 16-Law qualification passed on both Windows 11 and Ubuntu `ext4`, with Linux running ~1.5x–4.3x faster on build, cold-boot, and query latency.*
+
+---
+
 ## Public Documentation Map
 
 - **[`Blueprints/StrataEvo_qRAG_Whitepaper.md`](Blueprints/StrataEvo_qRAG_Whitepaper.md):** Black-box system architecture, fault resilience, and operational domain overview.
